@@ -1,4 +1,4 @@
-This document explains how to create SZF maps by using entities and logic plugin uses, this assumes you know how to use Hammer Editor at a basic level. This is last updated for `4.1.4.441`
+This document explains how to create SZF maps by using entities and logic plugin uses, this assumes you know how to use Hammer Editor at a basic level. This is last updated for `4.4.0.476`
 
 ## Weapons
 Weapon pickups in SZF come in 5 rarities:
@@ -19,6 +19,8 @@ In order to make a weapon grabbable for the mode, you have to place a `prop_dyna
 - `szf_weapon_rare_spawn`: Acts like `szf_weapon_spawn` and `szf_weapon_rare` combined, non-expiring rare weapon. Unlike `szf_weapon_rare`, it does not affect rare weapon cap, so it will always be a rare weapon no matter what.
 - `szf_weapon_static`: Can force set almost any TF2 weapon spawn as long as you assign it the appropriate model.
 - `szf_weapon_static_spawn`: Acts like `szf_weapon_spawn` and `szf_weapon_static` combined, non-expiring of almost any weapons you want.
+
+Weapon pickups can also be forced to roll for a specific class, by having it's name anywhere in pickup entity name. For example `szf_weapon_rare_demoman` would be the same as `szf_weapon_rare`, but it will only roll for Demoman's rare weapons.
 
 List of possible weapons with model path for `szf_weapon_static` and `szf_weapon_static_spawn` can be found in this [config](https://github.com/redsunservers/SuperZombieFortress/blob/master/addons/sourcemod/configs/szf/weapons.cfg). Note that skin may need to be set aswell if config listed it.
 
